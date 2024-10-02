@@ -16,6 +16,10 @@ Sabemos o quão difícil é, às vezes, mudar a filosofia de uma empresa. Porém
 
 ## **OKRs, Alavancas e Gestão Orientada a Objetivos​**
 
-* *OKRs*
+#### **OKRs**
 Toda empresa com certeza tem como objetivo evoluir e cada vez mais crescer, porem, algo muito importante que deve estar bem definidos nesta trajetória são os **OKRs**.
 Essa metodologia de gestão é utilizada para definir e acompanhar os objetivos de uma companhia, eles nos ajudam a medir o progresso em direção aos objetivos estabelecidos.
+
+#### **Gestão Orientada a Objetivos**
+
+Quando uma empresa utiliza os OKRs da maneira correta, isso significa que ela possui uma filosofia de **gestão orientada a objetivos**, porem, é importante que esses objetivos sejam claros para na organização, departamentos e funcionários.
