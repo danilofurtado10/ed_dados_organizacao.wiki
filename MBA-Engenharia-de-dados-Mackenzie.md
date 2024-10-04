@@ -41,3 +41,31 @@ Toda empresa tem como objetivo evoluir e crescer, porém, algo muito importante 
 <p align="justify">
 Quando uma empresa utiliza os OKRs da maneira correta, isso significa que ela possui uma filosofia de <strong>gestão orientada a objetivos</strong>. Porém, é importante que esses objetivos sejam claros para toda a organização, seus departamentos e funcionários. Vinculando esses tópicos com minha experiência de trabalho, sei muito bem que, quando os objetivos da empresa não estão bem alinhados com os funcionários, isso pode gerar grandes problemas.
 </p>
+
+## **Conceitos de KPIs e principais indicadores de negócios**
+
+Uma técnica de gestão muito importante que foi abordada neste curso foi os KPIs(Key Performance Indicator), que e muito importante para as empresa monitorarem seus processos de produção com qualidade, por exemplo: com ele as empresas conseguem avaliar o comportamento dos clientes, entender tendências e gerar bons insights para tomada de decisões. Ele e composto de 3 fatores: Meta, Métrica e Indicador(KPI). Com certeza empresas que tiverem seu KPIs bem definidos porederão tomar boas decisões para se manterem competitivas no mercado.
+
+<p align="center">
+<img src="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg"Descrição da Imagem" width="400">
+</p>
+
+## **Visão Avançada de KPIs**
+
+Como vimos no tópico anterior, os KPI são muito importante para as empresas, porem cada vez é mais necessário nao apenas medir , mas também interpretar, prever e otimizar. e isso e motivado pelo aumento da complexidade empresarial, da competição global, exigências dos Stakeholders e o aumento exponencial no volume e variedade de dados. Foi muito interessante aprender sobre os 4 tipos de análise a seguir:
+
+#### **Análise de Coorte**
+
+Muito importante para acompanhar e entender o comportamento dos clientes de um produto ou dos usuários de um serviço. Essa técnica agrupa pessoas com base em um evento ou ação comum . Com isso fica possível acompanhar o comportamento desses grupos ao longo do tempo. Abaixo segue um exemplo da analise de coorte de retenção.
+<p align="center">
+<img src="https://giovanidacruz.com.br/wp-content/uploads/2024/01/analise-de-coorte-min-jpg.webp" alt="Descrição da Imagem" width="400">
+</p>
+
+#### **Slicing e Dicing**
+
+Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados.
+O Slicing na analise de envolve a segmentação dos dados em partes menores com base em uma dimensão específica, o exempli dado do bolo em pedaços representa perfeitamente esta técnica.
+O Dicing ele analisa subconjunto específicos de dados, pegando o gancho do exemplo do bolo e como se pegássemos o bolo fatiado e separássemos uma fatia e fizessimos varias outras fatias, ou seja , esta tecnica é ultilizada quando queremos fazer uma busca bem especifica nos dados.
+<p align="center">
+<img src="![Slicing and Dicing](https://github.com/user-attachments/assets/a011e916-3920-4f5a-aa51-6b376bb58d12)" alt="Descrição da Imagem" width="400">
+</p>
