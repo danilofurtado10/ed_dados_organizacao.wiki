@@ -70,4 +70,3 @@ O Dicing ele analisa subconjunto específicos de dados, pegando o gancho do exem
 <p align="center">
 <img src="![Slicing and Dicing](https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2)" alt="Descrição da Imagem" width="400">
 </p>
-![Slicing and Dicing](https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2)
