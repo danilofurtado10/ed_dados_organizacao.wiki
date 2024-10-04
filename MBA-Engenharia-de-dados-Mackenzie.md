@@ -119,5 +119,6 @@ Por fim, vimos conceitos importantes sobre as qualidades que um líder de dados 
 
 ## **Conclusão**
 <p align="justify">
-Uma experiência incrível, um curso que proporcionou muito aprendizado e uma visão ampla sobre o papel dos dados nas organizações.
+Uma experiência incrível! O curso proporcionou um aprendizado significativo e uma visão abrangente sobre o papel dos dados nas organizações.
+Agradeço ao Professor Danilo Gallo por compartilhar seu valioso conhecimento conosco.
 </p>
