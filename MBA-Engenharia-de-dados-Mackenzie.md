@@ -33,7 +33,10 @@ Toda empresa tem como objetivo evoluir e crescer, porém, algo muito importante 
 </p>
 
 <p align="center">
-<img src="https://mereo.com/wp-content/uploads/2023/02/capa_artigo_desempenho-OKR-1536x603.jpg" alt="Descrição da Imagem" width="400">
+  <img src="https://mereo.com/wp-content/uploads/2023/02/capa_artigo_desempenho-OKR-1536x603.jpg" alt="Descrição da Imagem" width="400">
+</p>
+<p align="center">
+  Fonte: <a href="https://mereo.com/wp-content/uploads/2023/02/capa_artigo_desempenho-OKR-1536x603.jpg" target="_blank">Mereo</a>
 </p>
 
 #### **Gestão Orientada a Objetivos**
@@ -109,3 +112,6 @@ Por fim, vimos conceitos importantes sobre as qualidades que um líder de dados 
 </p>
 
 ## **Conclusões**
+<p align="justify">
+Uma experiência incrível, um curso que proporcionou muito aprendizado e uma visão ampla sobre o papel dos dados nas organizações.
+</p>
