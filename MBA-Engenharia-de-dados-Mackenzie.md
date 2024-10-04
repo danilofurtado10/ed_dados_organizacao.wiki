@@ -75,7 +75,7 @@ Essas técnicas envolvem a segmentação de dados para obter insights mais detal
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2" alt="Descrição da Imagem" width="400">
+<img src="https://github.com/user-attachments/assets/306d094e-22db-40fd-80e8-f14d9577a023" alt="Descrição da Imagem" width="400">
 </p>
 
 ### **Drill**
