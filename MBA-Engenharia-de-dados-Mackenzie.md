@@ -66,7 +66,8 @@ Muito importante para acompanhar e entender o comportamento dos clientes de um p
 Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados.
 O Slicing na analise de envolve a segmentação dos dados em partes menores com base em uma dimensão específica, o exempli dado do bolo em pedaços representa perfeitamente esta técnica.
 O Dicing ele analisa subconjunto específicos de dados, pegando o gancho do exemplo do bolo e como se pegássemos o bolo fatiado e separássemos uma fatia e fizessimos varias outras fatias, ou seja , esta tecnica é ultilizada quando queremos fazer uma busca bem especifica nos dados.
+
 <p align="center">
 <img src="![Slicing and Dicing](https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2)" alt="Descrição da Imagem" width="400">
 </p>
-
+![Slicing and Dicing](https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2)
