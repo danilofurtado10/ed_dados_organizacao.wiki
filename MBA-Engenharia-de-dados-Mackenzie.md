@@ -80,7 +80,7 @@ Muito importante para acompanhar e entender o comportamento dos clientes de um p
 ### **Slicing e Dicing**
 
 <p align="justify">
-Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados. O *Slicing* envolve a segmentação dos dados em partes menores com base em uma dimensão específica, como fatiar um bolo. Já o *Dicing* analisa subconjuntos específicos de dados, como se cortássemos uma fatia de bolo em pedaços menores, ou seja, essa técnica é utilizada quando queremos fazer uma busca bem específica nos dados.
+Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados. O </strong>Slicing</strong> envolve a segmentação dos dados em partes menores com base em uma dimensão específica, como fatiar um bolo. Já o </strong>Dicing</strong> analisa subconjuntos específicos de dados, como se cortássemos uma fatia de bolo em pedaços menores, ou seja, essa técnica é utilizada quando queremos fazer uma busca bem específica nos dados.
 </p>
 
 <p align="center">
