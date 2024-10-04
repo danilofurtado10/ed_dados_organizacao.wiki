@@ -42,31 +42,70 @@ Toda empresa tem como objetivo evoluir e crescer, porém, algo muito importante 
 Quando uma empresa utiliza os OKRs da maneira correta, isso significa que ela possui uma filosofia de <strong>gestão orientada a objetivos</strong>. Porém, é importante que esses objetivos sejam claros para toda a organização, seus departamentos e funcionários. Vinculando esses tópicos com minha experiência de trabalho, sei muito bem que, quando os objetivos da empresa não estão bem alinhados com os funcionários, isso pode gerar grandes problemas.
 </p>
 
-## **Conceitos de KPIs e principais indicadores de negócios**
+## **Conceitos de KPIs e Principais Indicadores de Negócios**
 
-Uma técnica de gestão muito importante que foi abordada neste curso foi os KPIs(Key Performance Indicator), que e muito importante para as empresa monitorarem seus processos de produção com qualidade, por exemplo: com ele as empresas conseguem avaliar o comportamento dos clientes, entender tendências e gerar bons insights para tomada de decisões. Ele e composto de 3 fatores: Meta, Métrica e Indicador(KPI). Com certeza empresas que tiverem seu KPIs bem definidos porederão tomar boas decisões para se manterem competitivas no mercado.
+<p align="justify">
+Uma técnica de gestão muito importante abordada neste curso foi o uso de KPIs (Key Performance Indicators), que são essenciais para as empresas monitorarem seus processos de produção com qualidade. Por exemplo, com os KPIs, as empresas conseguem avaliar o comportamento dos clientes, entender tendências e gerar bons insights para a tomada de decisões. Os KPIs são compostos de três fatores: Meta, Métrica e Indicador. Certamente, empresas que tiverem seus KPIs bem definidos poderão tomar boas decisões para se manterem competitivas no mercado.
+</p>
 
 <p align="center">
-<img src="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg"Descrição da Imagem" width="400">
+<img src="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg" alt="Descrição da Imagem" width="400">
 </p>
 
 ## **Visão Avançada de KPIs**
 
-Como vimos no tópico anterior, os KPI são muito importante para as empresas, porem cada vez é mais necessário nao apenas medir , mas também interpretar, prever e otimizar. e isso e motivado pelo aumento da complexidade empresarial, da competição global, exigências dos Stakeholders e o aumento exponencial no volume e variedade de dados. Foi muito interessante aprender sobre os 4 tipos de análise a seguir:
+<p align="justify">
+Como vimos no tópico anterior, os KPIs são muito importantes para as empresas. Porém, é cada vez mais necessário não apenas medir, mas também interpretar, prever e otimizar os dados. Isso é motivado pelo aumento da complexidade empresarial, da competição global, das exigências dos stakeholders e do crescimento exponencial no volume e variedade de dados. Foi muito interessante aprender sobre os quatro tipos de análise a seguir:
+</p>
 
-#### **Análise de Coorte**
+### **Análise de Coorte**
 
-Muito importante para acompanhar e entender o comportamento dos clientes de um produto ou dos usuários de um serviço. Essa técnica agrupa pessoas com base em um evento ou ação comum . Com isso fica possível acompanhar o comportamento desses grupos ao longo do tempo. Abaixo segue um exemplo da analise de coorte de retenção.
+<p align="justify">
+Muito importante para acompanhar e entender o comportamento dos clientes de um produto ou dos usuários de um serviço. Essa técnica agrupa pessoas com base em um evento ou ação comum. Com isso, torna-se possível acompanhar o comportamento desses grupos ao longo do tempo. Abaixo segue um exemplo da análise de coorte de retenção.
+</p>
+
 <p align="center">
 <img src="https://giovanidacruz.com.br/wp-content/uploads/2024/01/analise-de-coorte-min-jpg.webp" alt="Descrição da Imagem" width="400">
 </p>
 
-#### **Slicing e Dicing**
+### **Slicing e Dicing**
 
-Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados.
-O Slicing na analise de envolve a segmentação dos dados em partes menores com base em uma dimensão específica, o exempli dado do bolo em pedaços representa perfeitamente esta técnica.
-O Dicing ele analisa subconjunto específicos de dados, pegando o gancho do exemplo do bolo e como se pegássemos o bolo fatiado e separássemos uma fatia e fizessimos varias outras fatias, ou seja , esta tecnica é ultilizada quando queremos fazer uma busca bem especifica nos dados.
+<p align="justify">
+Essas técnicas envolvem a segmentação de dados para obter insights mais detalhados. O *Slicing* envolve a segmentação dos dados em partes menores com base em uma dimensão específica, como fatiar um bolo. Já o *Dicing* analisa subconjuntos específicos de dados, como se cortássemos uma fatia de bolo em pedaços menores, ou seja, essa técnica é utilizada quando queremos fazer uma busca bem específica nos dados.
+</p>
 
 <p align="center">
-<img src="![Slicing and Dicing](https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2)" alt="Descrição da Imagem" width="400">
+<img src="https://github.com/user-attachments/assets/9f728082-077f-4c0f-a4e0-fc2abc0444a2" alt="Descrição da Imagem" width="400">
 </p>
+
+### **Drill**
+
+<p align="justify">
+O *Drill* permite explorar dados em diferentes dimensões, sejam elas hierárquicas ou não. Existem três tipos:
+</p>
+
+* **Drill-down** - Quando temos uma hierarquia implícita ou explícita dos dados.​
+* **Drill-through** - Permite analisar dados sob outra perspectiva, mesmo que não haja uma hierarquia perfeita.​
+* **Drill-across** - Permite análises do mesmo dado em diversas dimensões adjacentes, mesmo que não façam parte de uma hierarquia inferior.
+
+## **Engenharia de Dados para Analytics**
+
+<p align="justify">
+De todos os tópicos abordados neste módulo, este foi o que achei mais empolgante, pois envolve construir e manter a infraestrutura necessária para coletar, armazenar e processar grandes volumes de dados, algo que me interessa muito. Apesar de ser importante saber manusear ferramentas como MySQL, Pentaho, Hadoop, entre outras, é ainda mais essencial compreender os fundamentos da Engenharia de Dados, pois eles são a base para construir uma estrutura de dados robusta e confiável. Os principais fundamentos incluem:
+</p>
+
+* **Processo de Engenharia de Dados** - Envolve o famoso termo ETL (Extração, Transformação e Carga).
+* **Pipelines de Dados** - São fluxos automatizados que movem dados de uma etapa para outra.
+* **Data Warehouse ou Data Lake** - São o destino final dos dados processados, onde eles são armazenados e podem ser analisados.
+
+<p align="justify">
+Essa foi uma aula muito prática, onde nos aprofundamos em todos os conceitos citados.
+</p>
+
+## **Liderança de Times de Dados**
+
+<p align="justify">
+Por fim, vimos conceitos importantes sobre as qualidades que um líder de dados deve ter. Algumas delas são: visão estratégica, gestão de projetos, desenvolvimento técnico, mentoria, colaboração e cultura data-driven. Um líder deve saber quais peças ele tem em sua equipe e usá-las da melhor forma. Também é importante identificar, ao repor um membro da equipe, qual é o perfil necessário para preencher aquela vaga. Com essas qualidades, certamente suas ações terão um impacto positivo na empresa.
+</p>
+
+## **Conclusões**
