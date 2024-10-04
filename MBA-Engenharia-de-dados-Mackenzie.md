@@ -117,7 +117,7 @@ Essa foi uma aula muito prática, onde nos aprofundamos em todos os conceitos ci
 Por fim, vimos conceitos importantes sobre as qualidades que um líder de dados deve ter. Algumas delas são: visão estratégica, gestão de projetos, desenvolvimento técnico, mentoria, colaboração e cultura data-driven. Um líder deve saber quais peças ele tem em sua equipe e usá-las da melhor forma. Também é importante identificar, ao repor um membro da equipe, qual é o perfil necessário para preencher aquela vaga. Com essas qualidades, certamente suas ações terão um impacto positivo na empresa.
 </p>
 
-## **Conclusões**
+## **Conclusão**
 <p align="justify">
 Uma experiência incrível, um curso que proporcionou muito aprendizado e uma visão ampla sobre o papel dos dados nas organizações.
 </p>
