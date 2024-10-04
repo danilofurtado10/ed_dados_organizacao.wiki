@@ -52,7 +52,10 @@ Uma técnica de gestão muito importante abordada neste curso foi o uso de KPIs 
 </p>
 
 <p align="center">
-<img src="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg" alt="Descrição da Imagem" width="400">
+  <img src="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg" alt="Descrição da Imagem" width="400">
+</p>
+<p align="center">
+  Fonte: <a href="https://mglobalmarketing.es/wp-content/uploads/2018/11/principales-kpis.jpg" target="_blank">MGlobal Marketing</a>
 </p>
 
 ## **Visão Avançada de KPIs**
@@ -68,7 +71,10 @@ Muito importante para acompanhar e entender o comportamento dos clientes de um p
 </p>
 
 <p align="center">
-<img src="https://giovanidacruz.com.br/wp-content/uploads/2024/01/analise-de-coorte-min-jpg.webp" alt="Descrição da Imagem" width="400">
+  <img src="https://giovanidacruz.com.br/wp-content/uploads/2024/01/analise-de-coorte-min-jpg.webp" alt="Descrição da Imagem" width="400">
+</p>
+<p align="center">
+  Fonte: <a href="https://giovanidacruz.com.br/wp-content/uploads/2024/01/analise-de-coorte-min-jpg.webp" target="_blank">Giovani da Cruz</a>
 </p>
 
 ### **Slicing e Dicing**
@@ -78,7 +84,7 @@ Essas técnicas envolvem a segmentação de dados para obter insights mais detal
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/306d094e-22db-40fd-80e8-f14d9577a023" alt="Descrição da Imagem" width="400">
+  <img src="https://github.com/user-attachments/assets/306d094e-22db-40fd-80e8-f14d9577a023" alt="Descrição da Imagem" width="400">
 </p>
 
 ### **Drill**
