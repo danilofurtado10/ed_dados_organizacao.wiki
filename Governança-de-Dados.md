@@ -24,12 +24,7 @@ _Este projeto tem como objetivo implementar uma governança de dados na empresa 
     <img src="https://github.com/user-attachments/assets/b2e079b8-3236-4a63-a248-1921ae0a638b" alt="Descrição da imagem">
 </div>
 
-# Guia de leitura
-<p align="justify">
-Este relatório contém os resultados da avaliação de maturidade baseada em dados. A primeira parte contém um breve resumo visual das principais pontuações que podem ser usadas para comunicar rapidamente os resultados. A outra parte consiste em um guia personalizado para a maturidade orientada por dados. A pontuação de maturidade para cada dimensão é usada para selecionar as informações mais relevantes do modelo de maturidade baseado em dados completo. Algum cuidado deve ser aplicado para interpretar corretamente esses resultados. O objetivo dessa avaliação é obter informações sobre a posição de sua organização e não comparar seus resultados com outros. Isso ocorre porque a visão do avaliador influencia os resultados. A avaliação também não deve ser usada como uma medida de desempenho. Usar essa avaliação como medida de desempenho encorajaria um viés otimista no preenchimento dos resultados. Nenhuma conclusão definitiva deve ser feita com base apenas nos resultados desta avaliação. Essa avaliação serve como ponto de partida para discussão, não como conclusão. A avaliação pode não levar em consideração todos os fatores e nuances contextuais.
-</p>
-
-## Dados Relatórios → análises 1.0
+### Dados Relatórios → análises 1.0
 
 <p align="justify">
 O foco no estágio de relatórios foi tornar os dados perspicazes para os usuários, disponibilizando-os em relatórios e painéis operacionais. No estágio Analisando, você se aprofunda nos dados para encontrar insights não visíveis da superfície. Onde você coletou dados anteriormente já disponíveis, agora você pode querer procurar criar fontes de dados adicionais. Você começará a coletar dados que não são apenas relevantes para relatórios, mas também para análises posteriores. Coletar mais dados e de diferentes fontes traz seus próprios desafios. A qualidade dos dados pode se tornar um problema se as fontes não forem confiáveis. Monitore a qualidade dos dados e atribua responsabilidade por determinados domínios para garantir que nunca caia abaixo do mínimo. A segurança e a privacidade devem ser uma grande preocupação e uma prioridade. Os dados do usuário devem ser anonimizados e protegidos.
@@ -40,7 +35,7 @@ O foco no estágio de relatórios foi tornar os dados perspicazes para os usuár
 - Defina uma estratégia para manter os dados seguros e privados.
 </p>
 
-## Métricas Relatórios → análises 1.3
+### Métricas Relatórios → análises 1.3
 
 <p align="justify">
 Nesta etapa, as métricas básicas são coletadas e exibidas em painéis. Como você está coletando métricas por mais tempo, agora também pode acompanhar os KPIs ao longo do tempo. Isso fornece informações adicionais sobre a progressão da organização. Certifique-se de perceber completamente o que impulsiona o KPI. Os KPIs são o resultado de um processo. Concentrar-se em um processo correto fornecerá resultados de longo prazo, enquanto inflar artificialmente os KPIs serve apenas para o curto prazo. Agora você também tem a capacidade de criar KPIs apoiados por modelos analíticos. Para uma análise do valor vitalício do cliente (CLV), você precisa de muito conhecimento histórico. Se você puder criar um modelo analítico que preveja o valor da vida útil do cliente para um novo cliente, poderá estimar quanto pode gastar para atrair esse cliente. O CLV também pode servir como um KPI que pode ser rastreado.
@@ -50,7 +45,7 @@ Nesta etapa, as métricas básicas são coletadas e exibidas em painéis. Como v
 - Crie modelos analíticos para apoiar os KPIs analíticos.
 </p>
 
-## Habilidades Relatórios → análises 1.0
+### Habilidades Relatórios → análises 1.0
 
 <p align="justify">
 A análise evolui da exibição de números para o cálculo de números, e as habilidades necessárias evoluem com ela. A mineração de dados e as habilidades analíticas são as habilidades mais importantes nesta fase. A equipe atual deve ser treinada para análises mais avançadas e a criação de modelos analíticos que possam ser usados para prever eventos futuros com base em novos dados recebidos. Além das estatísticas básicas, é necessário conhecimento avançado de dados e técnicas de mineração de dados. A retenção de talentos atuais também é uma prioridade, porque pode exigir muitos recursos para atualizar os funcionários recém-contratados. Uma equipe pequena no início significa que alguns indivíduos terão conhecimento crítico sobre os sistemas. Expandir a equipe espalhará o conhecimento crítico e ajudará a superar uma saída repentina.
@@ -60,7 +55,7 @@ A análise evolui da exibição de números para o cálculo de números, e as ha
 - Apresente aos funcionários habilidades básicas de alfabetização de dados.
 </p>
 
-## Tecnologia Relatórios → análises 1.5
+### Tecnologia Relatórios → análises 1.5
 <p align="justify">
 Enquanto no estágio de relatórios a infraestrutura era em grande parte ad hoc, uma
 plataforma de análise profissional será construída durante esse estágio. Os detalhes da
@@ -77,7 +72,7 @@ dados a tornar os dados disponíveis mais exploráveis e aumentar sua eficiênci
 * Padronize a tecnologia, as integrações e o armazenamento.
 * Adquira tecnologia que ajude os cientistas de dados a analisar dados.
 
-## Liderança Analisando → Otimização 2.0
+### Liderança Analisando → Otimização 2.0
 <p align="justify">
 A liderança tem a importante tarefa de liderar a organização através do abismo, de 'fazer
 análises' para 'análises de respiração'. Um grande progresso já foi feito e a organização
@@ -91,7 +86,7 @@ continuamente. Portanto, este é um passo crítico para a organização: você e
 - Incentive a cultura organizacional a ser a força motriz da análise, em vez da liderança.
 </p>
 
-## Cultura Analisando → Otimização 2.0
+### Cultura Analisando → Otimização 2.0
 <p align="justify">
 A cultura é provavelmente uma das coisas mais difíceis de mudar em qualquer
 organização. Mudar de cultura é uma tarefa árdua e não existe uma poção mágica. Uma
@@ -109,7 +104,7 @@ analítica.
 - Incentive a experimentação para testar novas otimizações.
 </p>
 
-## Estratégia Analisando → Otimização 2.0
+### Estratégia Analisando → Otimização 2.0
 <p align="justify">
 O Analytics continua a desempenhar um papel mais proeminente na estratégia da
 organização. Começamos com a análise em uma função de apoio na organização. Primeiro
@@ -130,7 +125,7 @@ produto. A análise tornou-se um componente ativo do processo.
 - Use análises integradas para criar uma experiência otimizada para o cliente.
 </p>
 
-## Agilidade Relatórios → análises 1.5
+### Agilidade Relatórios → análises 1.5
 <p align="justify">
 Onde a agilidade no primeiro estágio é caracterizada por sua natureza ad hoc, este estágio
 será focado na formalização de papéis e responsabilidades. Lutas e conflitos com a velha
@@ -145,7 +140,7 @@ vigor para gerenciar as solicitações de outros departamentos para a equipe de 
 - Atribua embaixadores para iniciativas analíticas em toda a organização.
 </p>
 
-## Integração Relatórios → análises 1.0
+### Integração Relatórios → análises 1.0
 <p align="justify">
 Mais integração ocorre neste estágio. A equipe de análise está apresentando novas
 recomendações, aprofundando-se nos dados disponíveis. Eles entregam relatórios
@@ -160,7 +155,7 @@ analíticas.
 - Crie relatórios e painéis disponíveis sob demanda com as informações certas.
 </p>
 
-## Empoderamento Relatórios → análises 1.3
+### Empoderamento Relatórios → análises 1.3
 <p align="justify">
 Os relatórios já estão fornecendo uma maneira de monitorar o desempenho. Os gerentes
 agora também podem estar interessados em melhorar esse desempenho por meio de uma
@@ -176,30 +171,27 @@ painéis.
 para criar sucesso?
 </p>
 
-# Maturidade de Dados
+## Maturidade de Dados
 
-### 1. Definição das áreas
-
-
-Baseado nas áreas de conhecimento da Roda DAMA, escolher qual ou quais áreas estarão no seu Plano de Governança de Dados:
+### Definição das áreas
 
 <p align="justify">
-Para o plano de Governança de Dados da Research Promotion, escolhemos as áreas de Qualidade de Dados e Arquitetura de Dados, conforme definidas pela Roda DAMA. A Qualidade de Dados é essencial para garantir que as informações utilizadas sejam precisas, completas, consistentes, e confiáveis, o que impacta diretamente a capacidade de tomar decisões baseadas em dados sólidos. Já a Arquitetura de Dados é vital para definir como os dados serão organizados, armazenados, integrados e acessados dentro da organização, assegurando que eles estejam estruturados de maneira eficiente e alinhada às necessidades operacionais e estratégicas. Essas áreas são a base para construir um ambiente de dados robusto que permita escalar as operações e fornecer insights de qualidade.
+
+Para o plano de Governança de Dados da Research Promotion, escolhemos as áreas de **Qualidade de Dados** e **Arquitetura de Dados**, conforme definidas pela Roda DAMA. A Qualidade de Dados é essencial para garantir que as informações utilizadas sejam precisas, completas, consistentes, e confiáveis, o que impacta diretamente a capacidade de tomar decisões baseadas em dados sólidos. Já a Arquitetura de Dados é vital para definir como os dados serão organizados, armazenados, integrados e acessados dentro da organização, assegurando que eles estejam estruturados de maneira eficiente e alinhada às necessidades operacionais e estratégicas. Essas áreas são a base para construir um ambiente de dados robusto que permita escalar as operações e fornecer insights de qualidade.
+
 </p>
 
-### 2. Definição do Objetivo
-
-Alinhado ao objetivo estratégico da sua organização, qual o objetivo a ser alcançado no Plano de Governança de Dados?
+### Definição do Objetivo
 
 <p align="justify">
 O objetivo do Plano de Governança de Dados da Research Promotion é melhorar a arquitetura e a qualidade dos dados da organização, a fim de aumentar a precisão e eficiência na tomada de decisões. Ao aprimorar a governança de dados, a organização estará melhor posicionada para implementar uma cultura data-driven, onde decisões estratégicas e operacionais sejam fundamentadas em dados confiáveis e bem estruturados. Este plano visa, assim, reduzir o retrabalho, mitigar erros causados por dados inconsistentes e melhorar a interoperabilidade dos sistemas internos, criando uma base sólida para inovações futuras, como a implementação de ferramentas de analytics avançado e inteligência artificial.
 </p>
 
-### 3. Identificar qual o problema você quer resolver
-
-
-Baseado nos desafios listados em aula, indique qual o problema você pretende resolver com o seu Plano de Governança de Dados:
+### Identificação do problema
 
 <p align="justify">
 O principal problema que o Plano de Governança de Dados busca resolver na Research Promotion é a baixa qualidade e estruturação dos dados, o que atualmente prejudica a organização, integridade e acessibilidade das informações críticas. A ausência de uma governança robusta faz com que a empresa enfrente dificuldades em manter dados consistentes e atualizados, o que afeta negativamente o processo decisório. Este plano tem como objetivo organizar melhor os dados, facilitando sua estruturação e acessibilidade, além de garantir que as informações sejam confiáveis e possam ser usadas de forma eficaz para suportar as necessidades de diferentes áreas de negócio.
 </p>
+
+## Criação do Comitê de Governança de Dados
+
