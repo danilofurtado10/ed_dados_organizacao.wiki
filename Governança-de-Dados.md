@@ -174,27 +174,26 @@ para criar sucesso?
 
 ### 1. Definição das áreas
 
-<p align="justify">
 
 Baseado nas áreas de conhecimento da Roda DAMA, escolher qual ou quais áreas estarão no seu Plano de Governança de Dados:
 
+<p align="justify">
 Para o plano de Governança de Dados da Research Promotion, escolhemos as áreas de Qualidade de Dados e Arquitetura de Dados, conforme definidas pela Roda DAMA. A Qualidade de Dados é essencial para garantir que as informações utilizadas sejam precisas, completas, consistentes, e confiáveis, o que impacta diretamente a capacidade de tomar decisões baseadas em dados sólidos. Já a Arquitetura de Dados é vital para definir como os dados serão organizados, armazenados, integrados e acessados dentro da organização, assegurando que eles estejam estruturados de maneira eficiente e alinhada às necessidades operacionais e estratégicas. Essas áreas são a base para construir um ambiente de dados robusto que permita escalar as operações e fornecer insights de qualidade.
 </p>
 
 ### 2. Definição do Objetivo
 
-<p align="justify">
-
 Alinhado ao objetivo estratégico da sua organização, qual o objetivo a ser alcançado no Plano de Governança de Dados?
 
+<p align="justify">
 O objetivo do Plano de Governança de Dados da Research Promotion é melhorar a arquitetura e a qualidade dos dados da organização, a fim de aumentar a precisão e eficiência na tomada de decisões. Ao aprimorar a governança de dados, a organização estará melhor posicionada para implementar uma cultura data-driven, onde decisões estratégicas e operacionais sejam fundamentadas em dados confiáveis e bem estruturados. Este plano visa, assim, reduzir o retrabalho, mitigar erros causados por dados inconsistentes e melhorar a interoperabilidade dos sistemas internos, criando uma base sólida para inovações futuras, como a implementação de ferramentas de analytics avançado e inteligência artificial.
 </p>
 
 ### 3. Identificar qual o problema você quer resolver
 
-<p align="justify">
 
 Baseado nos desafios listados em aula, indique qual o problema você pretende resolver com o seu Plano de Governança de Dados:
 
+<p align="justify">
 O principal problema que o Plano de Governança de Dados busca resolver na Research Promotion é a baixa qualidade e estruturação dos dados, o que atualmente prejudica a organização, integridade e acessibilidade das informações críticas. A ausência de uma governança robusta faz com que a empresa enfrente dificuldades em manter dados consistentes e atualizados, o que afeta negativamente o processo decisório. Este plano tem como objetivo organizar melhor os dados, facilitando sua estruturação e acessibilidade, além de garantir que as informações sejam confiáveis e possam ser usadas de forma eficaz para suportar as necessidades de diferentes áreas de negócio.
 </p>
