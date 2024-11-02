@@ -1,4 +1,3 @@
-# Dados e Analytics nas Organizações
 
 *Um breve resumo do que absorvi e vou levar de aprendizado deste módulo do curso.*
 
