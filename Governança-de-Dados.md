@@ -232,6 +232,10 @@ Para assegurar o funcionamento eficaz da governança de dados na Research Promot
 * Data Steward Central: Garante a qualidade e consistência dos dados, assegurando que as políticas sejam aplicadas de forma eficaz e que as necessidades das unidades de negócio sejam atendidas.
 * Compliance Officer: Assegura que as práticas de governança de dados estejam em conformidade com as regulamentações e leis aplicáveis, como a LGPD, promovendo a segurança e ética no uso dos dados.
 * Data Quality Analyst: Monitora e mantém a qualidade dos dados, identificando possíveis problemas e auxiliando os departamentos na implementação de melhorias contínuas.
+</p>
+
+<p align="justify">
+
 Além desses membros centrais, cada setor conta com um Chief Data Officer específico, responsável por gerenciar as práticas de dados dentro de seu respectivo domínio e garantir o alinhamento com a estratégia central de governança:
 
 * Chief Data Officer (CDO) Setor 1
