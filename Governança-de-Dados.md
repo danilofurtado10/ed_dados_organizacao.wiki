@@ -218,7 +218,7 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
 <p align="justify"> 
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/269b7112-afcb-44b8-8cee-d6c3cf56f42b" alt="Descrição da imagem">
+    <img src="https://github.com/user-attachments/assets/a9e1c7de-057a-4306-8f2d-06ad084a0f0b" alt="Descrição da imagem">
 </div>
 
 
@@ -233,6 +233,7 @@ Com o objetivo de garantir que a Research Promotion alcance uma governança de d
 * Data Governance Manager
 * Data Steward Central
 * Compliance Officer
+* Data Architect
 * Data Quality Analyst
 * Chief Data Officer (CDO) Setor 1
 * Chief Data Officer (CDO) Setor 2
@@ -256,11 +257,12 @@ Para assegurar o funcionamento eficaz da governança de dados na Research Promot
 
 <p align="justify">
 
-* Chief Data Officer (CDO) Central: Lidera a equipe central, desenvolvendo e implementando a estratégia de governança de dados, sempre alinhada aos objetivos estratégicos da organização.
-* Data Governance Manager: Coordena as atividades de governança de dados, supervisionando a aplicação de políticas e padrões de dados em toda a empresa.
-* Data Steward Central: Garante a qualidade e consistência dos dados, assegurando que as políticas sejam aplicadas de forma eficaz e que as necessidades das unidades de negócio sejam atendidas.
-* Compliance Officer: Assegura que as práticas de governança de dados estejam em conformidade com as regulamentações e leis aplicáveis, como a LGPD, promovendo a segurança e ética no uso dos dados.
-* Data Quality Analyst: Monitora e mantém a qualidade dos dados, identificando possíveis problemas e auxiliando os departamentos na implementação de melhorias contínuas.
+* **Chief Data Officer (CDO) Central**: Lidera a equipe central, desenvolvendo e implementando a estratégia de governança de dados, sempre alinhada aos objetivos estratégicos da organização.
+* **Data Governance Manager**: Coordena as atividades de governança de dados, supervisionando a aplicação de políticas e padrões de dados em toda a empresa.
+* **Data Steward Central**: Garante a qualidade e consistência dos dados, assegurando que as políticas sejam aplicadas de forma eficaz e que as necessidades das unidades de negócio sejam atendidas.
+* **Compliance Officer**: Assegura que as práticas de governança de dados estejam em conformidade com as regulamentações e leis aplicáveis, como a LGPD, promovendo a segurança e ética no uso dos dados.
+* **Data Architect**: É responsável por desenvolver e manter a arquitetura de dados da empresa, incluindo o design, integração e alinhamento das estruturas de dados com as necessidades organizacionais, assegurando que a infraestrutura seja escalável e segura para sustentar as práticas de governança de dados.
+* **Data Quality Analyst**: Monitora e mantém a qualidade dos dados, identificando possíveis problemas e auxiliando os departamentos na implementação de melhorias contínuas.
 
 </p>
 
@@ -278,3 +280,215 @@ Além desses membros centrais, cada setor conta com um Chief Data Officer espec�
 
 ## 5. Gestão de Qualidade de Dados e Políticas
 
+### 5.1 Qualidade de dados
+
+<p align="justify">
+
+Um dos pilares que a Research Promotion quer estabelecer é a qualidade de dados, assegurando que a tomada de decisão seja mais assertiva e rápida. Para alcançar esse objetivo, definimos papéis e responsabilidades separados por níveis de acesso, com um processo estruturado para garantir a qualidade dos dados em toda a organização.
+
+#### Estrutura para Garantia de Qualidade de Dados
+
+##### Definição de Padrões e Políticas de Dados
+Estabelecemos normas de qualidade de dados que definem os requisitos mínimos, como completude, precisão, consistência, integridade e atualidade. Esses padrões devem ser aplicados em todas as unidades para assegurar a uniformidade.
+
+##### Papéis e Responsabilidades Definidos por Níveis de Acesso
+Cada nível de acesso tem responsabilidades específicas na manutenção da qualidade dos dados:
+
+* **Data Steward**: Gerencia a qualidade e a conformidade dos dados nas áreas específicas, garantindo o atendimento aos padrões estabelecidos.
+* **Data Quality Analyst**: Monitora e identifica problemas de qualidade, atuando proativamente para sugerir melhorias e corrigir falhas.
+* **Compliance Officer**: Assegura que as práticas de dados estejam em conformidade com regulamentações, como a LGPD, e realiza auditorias regulares.
+##### Mecanismos de Monitoramento e Controle
+Implementamos ferramentas e processos de monitoramento contínuo para identificar rapidamente problemas de qualidade:
+
+* Relatórios automáticos de qualidade de dados.
+* Auditorias periódicas para avaliar a conformidade com os padrões.
+* Processos de feedback das unidades de negócio, permitindo que erros ou inconsistências sejam reportados e resolvidos.
+##### Treinamento e Capacitação
+Programas de capacitação contínua são realizados para que os colaboradores entendam a importância da qualidade de dados, saibam identificar problemas e possuam as ferramentas necessárias para manter os padrões definidos.
+
+##### Cultura de Melhoria Contínua
+Incentivamos uma cultura de melhoria contínua, promovendo a experimentação e a adoção de boas práticas para aprimorar a qualidade dos dados conforme a organização evolui.
+
+</p>
+
+### 5.2 Politicas de Governança de Dados
+
+#### 5.2.1 Introdução
+
+<p align="justify">
+
+A Research Promotion adota esta Política de Governança de Dados para garantir o uso eficaz e seguro dos dados em todas as operações, promovendo a qualidade e a confiabilidade dos dados como um dos pilares para uma tomada de decisão rápida e assertiva. Esta política estabelece diretrizes para a coleta, armazenamento, uso, compartilhamento e segurança dos dados, garantindo que estejam alinhados aos objetivos da empresa.
+
+</p>
+
+#### 5.2.2 Objetivo
+
+<p align="justify">
+
+O objetivo desta política é assegurar que os dados corporativos sejam gerenciados de maneira responsável, padronizada e segura, permitindo que a **Research Promotion**:
+
+* Utilize dados de alta qualidade para decisões estratégicas.
+* Garanta a conformidade com regulamentações como a LGPD.
+* Implemente uma estrutura de governança de dados eficaz e sustentável.
+* Promova uma cultura de dados em toda a organização.
+
+</p>
+
+#### 5.2.3 Princípios da Governança de Dados
+
+<p align="justify">
+
+Os princípios que orientam a governança de dados na **Research Promotion** são:
+
+</p>
+
+<p align="justify">
+
+* **Qualidade**: Todos os dados devem ser precisos, completos e atualizados.
+* **Segurança**: A segurança dos dados é prioridade, e todas as medidas para proteger contra perda, roubo e acesso não autorizado serão aplicadas.
+* **Transparência**: Os dados devem ser coletados e gerenciados de forma transparente e documentada.
+* **Conformidade**: Os dados devem estar em conformidade com todas as regulamentações aplicáveis.
+* **Responsabilidade**: Todos os usuários e gestores de dados devem estar cientes de suas responsabilidades para manter a integridade e a segurança dos dados.
+
+</p>
+
+#### 5.2.4 Estrutura de Governança de Dados
+
+<p align="justify">
+
+##### a) Comitê de Governança de Dados
+O Comitê de Governança de Dados é composto por membros estratégicos da organização, como Chief Data Officers, Data Governance Manager, Data Stewards e Compliance Officers, com a liderança do Chief Data Officer Central. Suas principais responsabilidades incluem:
+
+</p>
+
+<p align="justify">
+
+* Definir e revisar as políticas e padrões de governança de dados.
+* Monitorar a conformidade com a política de governança de dados.
+* Identificar e mitigar riscos relacionados aos dados.
+* Promover uma cultura orientada por dados em todos os setores.
+
+</p>
+
+##### b) Papéis e Responsabilidades
+
+<p align="justify">
+
+* **Chief Data Officer (CDO) Central**: Define a estratégia de dados e coordena a execução da governança de dados em toda a empresa.
+* **Data Governance Manager**: Supervisiona a implementação de políticas e padrões.
+* **Data Steward Central**: Gerencia a qualidade dos dados em cada área de negócios.
+* **Data Architect**: Garantir que a estrutura dos dados atenda aos requisitos de governança, escalabilidade e segurança, alinhando-se às políticas e diretrizes estabelecidas pelo comitê.
+* **Data Quality Analyst**: Monitora e avalia continuamente a qualidade dos dados.
+* **Compliance Officer**: Garante a conformidade com leis e regulamentações aplicáveis.
+* **Chief Data Officer (CDO) (de cada setor)**: Cada CDO de setor é responsável por alinhar a estratégia de dados de seu setor com a política geral de governança de dados da empresa. Ele garante que as práticas de dados estejam em conformidade com os padrões da empresa, facilitando a comunicação entre o setor e a equipe central. Além disso, o CDO promove a cultura de governança de dados no setor, garantindo o uso consistente e ético dos dados em suas operações.
+
+* **Data Owner (de cada setor)**: Os Data Owners de cada setor têm a responsabilidade de tomar decisões sobre a utilização e o acesso aos dados sob sua gestão. Eles estabelecem diretrizes para a coleta, armazenamento e compartilhamento de dados, garantindo a proteção e a qualidade dos dados. Além disso, o Data Owner é a autoridade final em seu setor para aprovação de novos usos de dados, assegurando que sejam alinhados aos objetivos de governança de dados da Research Promotion.
+
+* **Data Steward (de cada setor)**: Cada Data Steward atua como o guardião dos dados em seu setor, cuidando da qualidade, consistência e integridade dos dados. Eles monitoram e executam as políticas de qualidade de dados e trabalham diretamente com os Data Owners para resolver questões de qualidade e conformidade. O Data Steward é responsável também por documentar fluxos de dados e processos, promovendo o uso adequado dos dados de acordo com as diretrizes da governança.
+
+</p>
+
+#### 5.2.5 Diretrizes para Qualidade de Dados
+
+<p align="justify">
+
+A qualidade de dados é um pilar essencial, e a Research Promotion compromete-se a:
+
+</p>
+
+<p align="justify">
+
+* Implementar processos e ferramentas de monitoramento de qualidade.
+* Realizar auditorias periódicas para garantir a conformidade com os padrões de dados.
+* Promover treinamentos para que os colaboradores compreendam os requisitos de qualidade de dados.
+
+</p>
+
+#### 5.2.6 Segurança e Privacidade de Dados
+##### a) Segurança
+
+<p align="justify">
+
+A Research Promotion deve garantir a segurança de todos os dados, adotando práticas como:
+
+</p>
+
+<p align="justify">
+
+* Controle de acesso baseado em função, limitando o acesso a dados sensíveis a usuários autorizados.
+* Implementação de medidas técnicas, como criptografia e autenticação multifatorial.
+* Realização de auditorias de segurança regulares.
+
+</p>
+
+##### b) Privacidade
+
+<p align="justify">
+
+A privacidade dos dados é fundamental, e todos os dados pessoais devem ser tratados de acordo com a LGPD e outras leis aplicáveis. São adotadas práticas como:
+
+</p>
+
+<p align="justify">
+
+* Coleta mínima necessária de dados pessoais.
+* Consentimento do titular dos dados para a coleta e processamento, quando necessário.
+* Garantia dos direitos dos titulares de dados em relação à sua privacidade.
+
+</p>
+
+#### 5.2.7 Padrões e Procedimentos Operacionais
+
+<p align="justify">
+
+Para garantir a aplicação consistente da governança de dados, a Research Promotion:
+
+</p>
+
+<p align="justify">
+
+* Estabelece padrões para o ciclo de vida dos dados, desde a coleta até o arquivamento e descarte.
+* Documenta todos os procedimentos relacionados à governança de dados, assegurando que sejam compreensíveis e acessíveis para todos os colaboradores.
+* Promove a atualização periódica dos padrões para refletir mudanças nas regulamentações e necessidades empresariais.
+
+</p>
+
+#### 5.2.8 Conformidade e Monitoramento
+
+<p align="justify">
+
+Para garantir a aderência à Política de Governança de Dados, serão realizados:
+
+</p>
+
+<p align="justify">
+
+* Monitoramento Contínuo: Relatórios de conformidade e métricas de qualidade de dados serão gerados e revisados pelo Comitê de Governança.
+* Auditorias Internas: O Comitê de Governança de Dados deve realizar auditorias periódicas para identificar possíveis violações e oportunidades de melhoria.
+* Acompanhamento de Incidentes: Todos os incidentes de segurança e privacidade de dados devem ser investigados, documentados e tratados conforme a política de segurança.
+
+</p>
+
+#### 5.2.9 Cultura e Treinamento
+
+<p align="justify">
+
+A Research Promotion incentiva uma cultura de dados e oferece treinamentos regulares sobre:
+
+</p>
+
+<p align="justify">
+
+* A importância da governança de dados e seus benefícios.
+* Procedimentos para identificação e mitigação de riscos.
+* Práticas de segurança e privacidade.
+
+</p>
+
+##### 5.2.10 Revisão e Atualização da Política
+
+<p align="justify">
+
+A Política de Governança de Dados será revisada anualmente pelo Comitê de Governança de Dados para refletir mudanças regulatórias, tecnológicas e operacionais. Alterações na política devem ser comunicadas a todos os colaboradores.
+
+</p>
