@@ -192,7 +192,7 @@ painéis.
 para criar sucesso?
 </p>
 
-## 2. Maturidade de Dados
+## 2. Maturidade de Dados - Research Promotion
 
 ### Definição das áreas
 
@@ -214,7 +214,7 @@ O objetivo do Plano de Governança de Dados da Research Promotion é melhorar a 
 O principal problema que o Plano de Governança de Dados busca resolver na Research Promotion é a baixa qualidade e estruturação dos dados, o que atualmente prejudica a organização, integridade e acessibilidade das informações críticas. A ausência de uma governança robusta faz com que a empresa enfrente dificuldades em manter dados consistentes e atualizados, o que afeta negativamente o processo decisório. Este plano tem como objetivo organizar melhor os dados, facilitando sua estruturação e acessibilidade, além de garantir que as informações sejam confiáveis e possam ser usadas de forma eficaz para suportar as necessidades de diferentes áreas de negócio.
 </p>
 
-## 3. Estrutura Operacional da Governança de Dados
+## 3. Estrutura Operacional da Governança de Dados - Research Promotion
 
 <p align="justify"> 
 
@@ -223,7 +223,7 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
 </div>
 
 
-## 4. Criação do Comitê de Governança de Dados
+## 4. Criação do Comitê de Governança de Dados - Research Promotion
 ### 4.1 Composição do Comitê
 
 <p align="justify"> 
@@ -272,7 +272,7 @@ Além desses membros centrais, cada setor conta com um Chief Data Officer espec�
 * Chief Data Officer (CDO) Setor 4
 * Chief Data Officer (CDO) Setor 5
 
-## 5. Gestão de Qualidade de Dados e Políticas
+## 5. Gestão de Qualidade de Dados e Políticas - Research Promotion
 
 ### 5.1 Qualidade de dados
 
