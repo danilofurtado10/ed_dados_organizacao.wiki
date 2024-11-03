@@ -194,4 +194,50 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
 </p>
 
 ## Criação do Comitê de Governança de Dados
+### Composição do Comitê
 
+<p align="justify"> 
+
+Com o objetivo de garantir que a Research Promotion alcance uma governança de dados eficaz e de alta qualidade, foi criado um comitê de governança de dados composto por membros-chave de toda a organização:
+
+* Chief Data Officer (CDO) Central
+* Data Governance Manager
+* Data Steward Central
+* Compliance Officer
+* Data Quality Analyst
+* Chief Data Officer (CDO) Setor 1
+* Chief Data Officer (CDO) Setor 2
+* Chief Data Officer (CDO) Setor 3
+* Chief Data Officer (CDO) Setor 4
+* Chief Data Officer (CDO) Setor 5
+
+</p>
+
+### Modelo Operacional Federado
+
+<p align="justify">
+Após uma análise detalhada das necessidades da Research Promotion e do fluxo de informações na empresa, foi estabelecido que a estrutura organizacional de governança de dados mais adequada é a Federada (ou Híbrida). Essa configuração permite que cada setor atenda às suas particularidades, ao mesmo tempo em que promove uma governança de dados consistente e integrada em toda a organização. O setor central de governança de dados assume um papel fundamental, coordenando e orientando os setores específicos para garantir alinhamento estratégico e operacional, com processos e diretrizes harmonizados que suportem a uniformidade e qualidade dos dados em todas as áreas da empresa.
+</p>
+
+### Papéis e Responsabilidades
+
+<p align="justify">
+Para assegurar o funcionamento eficaz da governança de dados na Research Promotion, foram definidos papéis específicos para cada membro do Comitê de Governança de Dados:
+</p>
+
+<p align="justify">
+
+* Chief Data Officer (CDO) Central: Lidera a equipe central, desenvolvendo e implementando a estratégia de governança de dados, sempre alinhada aos objetivos estratégicos da organização.
+* Data Governance Manager: Coordena as atividades de governança de dados, supervisionando a aplicação de políticas e padrões de dados em toda a empresa.
+* Data Steward Central: Garante a qualidade e consistência dos dados, assegurando que as políticas sejam aplicadas de forma eficaz e que as necessidades das unidades de negócio sejam atendidas.
+* Compliance Officer: Assegura que as práticas de governança de dados estejam em conformidade com as regulamentações e leis aplicáveis, como a LGPD, promovendo a segurança e ética no uso dos dados.
+* Data Quality Analyst: Monitora e mantém a qualidade dos dados, identificando possíveis problemas e auxiliando os departamentos na implementação de melhorias contínuas.
+Além desses membros centrais, cada setor conta com um Chief Data Officer específico, responsável por gerenciar as práticas de dados dentro de seu respectivo domínio e garantir o alinhamento com a estratégia central de governança:
+
+* Chief Data Officer (CDO) Setor 1
+* Chief Data Officer (CDO) Setor 2
+* Chief Data Officer (CDO) Setor 3
+* Chief Data Officer (CDO) Setor 4
+* Chief Data Officer (CDO) Setor 5
+
+</p>
