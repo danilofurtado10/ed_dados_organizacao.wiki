@@ -24,7 +24,8 @@ _Este projeto tem como objetivo implementar uma governança de dados na empresa 
     <img src="https://github.com/user-attachments/assets/b2e079b8-3236-4a63-a248-1921ae0a638b" alt="Descrição da imagem">
 </div>
 
-### 1.1 Dados 
+### **1.1** Dados 
+
 #### Relatórios → análises 1.0
 
 <p align="justify">
@@ -273,3 +274,6 @@ Além desses membros centrais, cada setor conta com um Chief Data Officer espec�
 * Chief Data Officer (CDO) Setor 5
 
 </p>
+
+## 5. Gestão de Qualidade de Dados e Políticas
+
