@@ -1,8 +1,7 @@
 # Governaça de dados - Research Promotion
 
-<p align="justify">
 _Este projeto tem como objetivo implementar uma governança de dados na empresa fictícia chamada Research Promotion. Será elaborado um plano de governança de dados que abrange desde a análise da maturidade de dados até a implementação da governança de dados na empresa._
-</p>
+
 
 ## 1. Avaliação de Maturidade de Dados (Modelo 5x10)
 
