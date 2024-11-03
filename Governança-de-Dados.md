@@ -286,27 +286,27 @@ Além desses membros centrais, cada setor conta com um Chief Data Officer espec�
 
 Um dos pilares que a Research Promotion quer estabelecer é a qualidade de dados, assegurando que a tomada de decisão seja mais assertiva e rápida. Para alcançar esse objetivo, definimos papéis e responsabilidades separados por níveis de acesso, com um processo estruturado para garantir a qualidade dos dados em toda a organização.
 
-#### Estrutura para Garantia de Qualidade de Dados
+#### 5.1.1 Estrutura para Garantia de Qualidade de Dados
 
-##### Definição de Padrões e Políticas de Dados
+##### a) Definição de Padrões e Políticas de Dados
 Estabelecemos normas de qualidade de dados que definem os requisitos mínimos, como completude, precisão, consistência, integridade e atualidade. Esses padrões devem ser aplicados em todas as unidades para assegurar a uniformidade.
 
-##### Papéis e Responsabilidades Definidos por Níveis de Acesso
+##### b) Papéis e Responsabilidades Definidos por Níveis de Acesso
 Cada nível de acesso tem responsabilidades específicas na manutenção da qualidade dos dados:
 
 * **Data Steward**: Gerencia a qualidade e a conformidade dos dados nas áreas específicas, garantindo o atendimento aos padrões estabelecidos.
 * **Data Quality Analyst**: Monitora e identifica problemas de qualidade, atuando proativamente para sugerir melhorias e corrigir falhas.
 * **Compliance Officer**: Assegura que as práticas de dados estejam em conformidade com regulamentações, como a LGPD, e realiza auditorias regulares.
-##### Mecanismos de Monitoramento e Controle
+##### c) Mecanismos de Monitoramento e Controle
 Implementamos ferramentas e processos de monitoramento contínuo para identificar rapidamente problemas de qualidade:
 
 * Relatórios automáticos de qualidade de dados.
 * Auditorias periódicas para avaliar a conformidade com os padrões.
 * Processos de feedback das unidades de negócio, permitindo que erros ou inconsistências sejam reportados e resolvidos.
-##### Treinamento e Capacitação
+##### d) Treinamento e Capacitação
 Programas de capacitação contínua são realizados para que os colaboradores entendam a importância da qualidade de dados, saibam identificar problemas e possuam as ferramentas necessárias para manter os padrões definidos.
 
-##### Cultura de Melhoria Contínua
+##### e) Cultura de Melhoria Contínua
 Incentivamos uma cultura de melhoria contínua, promovendo a experimentação e a adoção de boas práticas para aprimorar a qualidade dos dados conforme a organização evolui.
 
 </p>
