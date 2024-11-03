@@ -381,12 +381,10 @@ O Comitê de Governança de Dados é composto por membros estratégicos da organ
 * **Data Quality Analyst**: Monitora e avalia continuamente a qualidade dos dados.
 * **Compliance Officer**: Garante a conformidade com leis e regulamentações aplicáveis.
 * **Chief Data Officer (CDO) (de cada setor)**: Cada CDO de setor é responsável por alinhar a estratégia de dados de seu setor com a política geral de governança de dados da empresa. Ele garante que as práticas de dados estejam em conformidade com os padrões da empresa, facilitando a comunicação entre o setor e a equipe central. Além disso, o CDO promove a cultura de governança de dados no setor, garantindo o uso consistente e ético dos dados em suas operações.
-
 * **Data Owner (de cada setor)**: Os Data Owners de cada setor têm a responsabilidade de tomar decisões sobre a utilização e o acesso aos dados sob sua gestão. Eles estabelecem diretrizes para a coleta, armazenamento e compartilhamento de dados, garantindo a proteção e a qualidade dos dados. Além disso, o Data Owner é a autoridade final em seu setor para aprovação de novos usos de dados, assegurando que sejam alinhados aos objetivos de governança de dados da Research Promotion.
-
 * **Data Steward (de cada setor)**: Cada Data Steward atua como o guardião dos dados em seu setor, cuidando da qualidade, consistência e integridade dos dados. Eles monitoram e executam as políticas de qualidade de dados e trabalham diretamente com os Data Owners para resolver questões de qualidade e conformidade. O Data Steward é responsável também por documentar fluxos de dados e processos, promovendo o uso adequado dos dados de acordo com as diretrizes da governança.
-
 </p>
+
 
 #### 5.2.5 Diretrizes para Qualidade de Dados
 
