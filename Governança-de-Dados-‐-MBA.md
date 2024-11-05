@@ -475,7 +475,7 @@ A Research Promotion incentiva uma cultura de dados e oferece treinamentos regul
 
 </p>
 
-##### 5.2.10 Revisão e Atualização da Política
+#### 5.2.10 Revisão e Atualização da Política
 
 <p align="justify">
 A Política de Governança de Dados será revisada anualmente pelo Comitê de Governança de Dados para refletir mudanças regulatórias, tecnológicas e operacionais. Alterações na política devem ser comunicadas a todos os colaboradores.
