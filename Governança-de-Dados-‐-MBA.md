@@ -219,7 +219,7 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
 <p align="justify"> 
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/a9e1c7de-057a-4306-8f2d-06ad084a0f0b" alt="Descrição da imagem">
+    <img src="https://github.com/user-attachments/assets/32de80c8-77f0-44b9-8276-d9bfee6883be" alt="Descrição da imagem">
 </div>
 
 
@@ -230,17 +230,17 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
 
 Com o objetivo de garantir que a Research Promotion alcance uma governança de dados eficaz e de alta qualidade, foi criado um comitê de governança de dados composto por membros-chave de toda a organização:
 
-* Chief Data Officer (CDO) Central
+* Chief Data Officer (CDO)
 * Data Governance Manager
 * Data Steward Central
 * Compliance Officer
 * Data Architect
 * Data Quality Analyst
-* Chief Data Officer (CDO) Setor 1
-* Chief Data Officer (CDO) Setor 2
-* Chief Data Officer (CDO) Setor 3
-* Chief Data Officer (CDO) Setor 4
-* Chief Data Officer (CDO) Setor 5
+* Data Owner Setor 1
+* Data Owner Setor 2
+* Data Owner Setor 3
+* Data Owner Setor 4
+* Data Owner Setor 5
 
 </p>
 
@@ -264,13 +264,13 @@ Para assegurar o funcionamento eficaz da governança de dados na Research Promot
 * **Data Quality Analyst**: Monitora e mantém a qualidade dos dados, identificando possíveis problemas e auxiliando os departamentos na implementação de melhorias contínuas.
 
 <p align="justify">
-Além desses membros centrais, cada setor conta com um Chief Data Officer específico, responsável por gerenciar as práticas de dados dentro de seu respectivo domínio e garantir o alinhamento com a estratégia central de governança: </p>
+Além desses membros centrais, cada setor conta com um Data Owner específico, responsável por garantir a qualidade, segurança e conformidade dos dados, classificá-los e catalogá-los adequadamente, prover acesso seguro e ético, acompanhar o ciclo de vida dos dados e promover a melhoria contínua no uso e reutilização dos dados. Essas responsabilidades asseguram que os dados sejam gerenciados de forma eficaz e segura, maximizando seu valor para a organização: </p>
 
-* Chief Data Officer (CDO) Setor 1
-* Chief Data Officer (CDO) Setor 2
-* Chief Data Officer (CDO) Setor 3
-* Chief Data Officer (CDO) Setor 4
-* Chief Data Officer (CDO) Setor 5
+* Data Owner Setor 1
+* Data Owner Setor 2
+* Data Owner Setor 3
+* Data Owner Setor 4
+* Data Owner Setor 5
 
 ## 5. Gestão de Qualidade de Dados e Políticas - Research Promotion
 
@@ -376,7 +376,6 @@ O Comitê de Governança de Dados é composto por membros estratégicos da organ
 * **Data Architect**: Garantir que a estrutura dos dados atenda aos requisitos de governança, escalabilidade e segurança, alinhando-se às políticas e diretrizes estabelecidas pelo comitê.
 * **Data Quality Analyst**: Monitora e avalia continuamente a qualidade dos dados.
 * **Compliance Officer**: Garante a conformidade com leis e regulamentações aplicáveis.
-* **Chief Data Officer (CDO) (de cada setor)**: Cada CDO de setor é responsável por alinhar a estratégia de dados de seu setor com a política geral de governança de dados da empresa. Ele garante que as práticas de dados estejam em conformidade com os padrões da empresa, facilitando a comunicação entre o setor e a equipe central. Além disso, o CDO promove a cultura de governança de dados no setor, garantindo o uso consistente e ético dos dados em suas operações.
 * **Data Owner (de cada setor)**: Os Data Owners de cada setor têm a responsabilidade de tomar decisões sobre a utilização e o acesso aos dados sob sua gestão. Eles estabelecem diretrizes para a coleta, armazenamento e compartilhamento de dados, garantindo a proteção e a qualidade dos dados. Além disso, o Data Owner é a autoridade final em seu setor para aprovação de novos usos de dados, assegurando que sejam alinhados aos objetivos de governança de dados da Research Promotion.
 * **Data Steward (de cada setor)**: Cada Data Steward atua como o guardião dos dados em seu setor, cuidando da qualidade, consistência e integridade dos dados. Eles monitoram e executam as políticas de qualidade de dados e trabalham diretamente com os Data Owners para resolver questões de qualidade e conformidade. O Data Steward é responsável também por documentar fluxos de dados e processos, promovendo o uso adequado dos dados de acordo com as diretrizes da governança.
 
@@ -480,4 +479,317 @@ A Research Promotion incentiva uma cultura de dados e oferece treinamentos regul
 <p align="justify">
 A Política de Governança de Dados será revisada anualmente pelo Comitê de Governança de Dados para refletir mudanças regulatórias, tecnológicas e operacionais. Alterações na política devem ser comunicadas a todos os colaboradores.
 
+</p>
+
+<h3>5.2.11 Consequências por Quebra da Política de Governança de Dados</h3>
+<p align="justify">
+A Research Promotion adota uma abordagem de tolerância zero para violações intencionais da Política de Governança de Dados. Qualquer desvio das diretrizes estabelecidas será tratado com seriedade, levando em consideração a gravidade da infração e o impacto nos dados corporativos. As medidas aplicáveis incluem:
+</p>
+
+<h4>1. Categorias de Violações</h4>
+<p align="justify">
+As infrações à política de governança de dados serão classificadas como:
+</p>
+<ul>
+<li><b>Leves:</b> Erros ocasionais ou por desconhecimento das normas, sem impacto significativo.</li>
+<li><b>Moderadas:</b> Negligência ou descumprimento repetido, com impacto limitado nos dados ou operações.</li>
+<li><b>Graves:</b> Violação intencional ou descumprimento que comprometa a segurança, privacidade ou integridade dos dados.</li>
+</ul>
+
+<h4>2. Medidas Corretivas e Sanções</h4>
+<p align="justify">
+<b>a) Para violações leves:</b>
+</p>
+<ul>
+<li>Orientação formal sobre a política e a necessidade de conformidade.</li>
+<li>Participação obrigatória em treinamentos adicionais de governança de dados.</li>
+</ul>
+
+<p align="justify">
+<b>b) Para violações moderadas:</b>
+</p>
+<ul>
+<li>Advertência escrita registrada no histórico do colaborador.</li>
+<li>Restrição temporária de acesso a sistemas de dados sensíveis.</li>
+<li>Reavaliação das permissões de acesso.</li>
+</ul>
+
+<p align="justify">
+<b>c) Para violações graves:</b>
+</p>
+<ul>
+<li>Suspensão ou rescisão do contrato de trabalho, conforme legislação aplicável.</li>
+<li>Comunicação às autoridades competentes em casos que envolvam descumprimento legal, como infrações à LGPD.</li>
+</ul>
+
+<h4>3. Investigação de Violações</h4>
+<p align="justify">
+Todas as suspeitas de violação serão investigadas pelo Comitê de Governança de Dados. A investigação incluirá a coleta de evidências, entrevistas com envolvidos e análise do impacto causado.
+</p>
+
+<h4>4. Reabilitação e Prevenção</h4>
+<p align="justify">
+Após medidas corretivas, o colaborador pode ser submetido a um plano de reabilitação, incluindo treinamento intensivo. O Comitê de Governança de Dados revisará os processos e controles para evitar recorrências.
+</p>
+
+<h2>6. Gestão de Metadados</h2>
+<p align="justify">
+A gestão de metadados é fundamental para garantir que os dados da organização sejam compreensíveis, acessíveis e bem organizados. Por meio de um catálogo centralizado e de padrões consistentes, a Research Promotion visa criar um ambiente em que os dados sejam facilmente localizáveis e utilizáveis, apoiando decisões estratégicas e operacionais.
+</p>
+
+<h3>6.1 Catálogo de Dados</h3>
+<p align="justify">
+O catálogo de dados é uma ferramenta essencial para gerenciar e documentar os metadados corporativos. Ele proporciona uma visão centralizada das informações disponíveis, promovendo transparência, acessibilidade e governança eficiente.
+</p>
+
+<h4>Medidas a serem implementadas:</h4>
+<ol>
+<li>
+<p align="justify"><b>Inventário de Dados:</b>
+<ul>
+<li>Identificar e documentar todas as fontes de dados disponíveis na organização.</li>
+<li>Classificar os dados com base em critérios como proprietário, formato, finalidade e sensibilidade.</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Ferramentas de Catalogação:</b>
+<ul>
+<li>Implementar ferramentas para criação e manutenção do catálogo (ex.: Alteryx Connect, Collibra ou Apache Atlas).</li>
+<li>Atualizar o catálogo de forma contínua para refletir mudanças no ambiente de dados.</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Acessibilidade e Consulta:</b>
+<ul>
+<li>Garantir que o catálogo seja acessível a colaboradores autorizados por meio de uma interface intuitiva.</li>
+<li>Disponibilizar mecanismos de busca para facilitar a localização de dados específicos.</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Treinamento de Usuários:</b>
+<ul>
+<li>Capacitar os colaboradores para o uso eficaz do catálogo, incentivando a adoção e o entendimento da estrutura.</li>
+</ul>
+</p>
+</li>
+</ol>
+
+<h3>6.2 Padrões de Nomenclatura e Classificação</h3>
+<p align="justify">
+A definição de padrões claros para nomenclatura e classificação de dados é essencial para promover consistência, reduzir ambiguidades e facilitar a integração entre sistemas.
+</p>
+
+<h4>Medidas a serem implementadas:</h4>
+<ol>
+<li>
+<p align="justify"><b>Padrões de Nomenclatura:</b>
+<ul>
+<li>Criar um conjunto de diretrizes para nomeação de objetos de dados (arquivos, tabelas, colunas, etc.), incluindo:
+<ul>
+<li>Uso de nomes descritivos e padronizados.</li>
+<li>Proibição de abreviações não documentadas.</li>
+<li>Uso de convenções como CamelCase, snake_case ou kebab-case, conforme aplicável.</li>
+</ul>
+</li>
+<li>Exemplo:
+<ul>
+<li>Tabelas: <code>tbl_VendasMensais</code></li>
+<li>Colunas: <code>col_ValorTotal</code></li>
+</ul>
+</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Classificação de Dados:</b>
+<ul>
+<li>Categorizar os dados com base em sensibilidade, acessibilidade e finalidade, adotando níveis como:
+<ul>
+<li><b>Público:</b> Dados acessíveis a todos, sem restrições.</li>
+<li><b>Interno:</b> Dados de uso exclusivo da organização.</li>
+<li><b>Confidencial:</b> Dados sensíveis ou regulados, com acesso limitado.</li>
+<li><b>Restrito:</b> Dados de alta sensibilidade, com acesso estritamente controlado.</li>
+</ul>
+</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Revisão e Atualização:</b>
+<ul>
+<li>Revisar periodicamente as regras de nomenclatura e classificação para assegurar alinhamento com as mudanças organizacionais e regulamentações.</li>
+</ul>
+</p>
+</li>
+
+<li>
+<p align="justify"><b>Automação de Classificação:</b>
+<ul>
+<li>Sempre que possível, implementar ferramentas para classificação automática de dados com base em metadados, utilizando algoritmos e inteligência artificial.</li>
+</ul>
+</p>
+</li>
+</ol>
+
+<h2>7. Roadmap de Implementação e Monitoramento</h2>
+<p align="justify">
+O sucesso do plano de governança de dados depende de uma implementação estruturada, com etapas bem definidas e acompanhamento contínuo. Este roadmap estabelece as etapas para a execução e os mecanismos de monitoramento para assegurar a aderência às diretrizes propostas.
+</p>
+
+<h3>7.1 Roadmap de Implementação</h3>
+<p align="justify">
+A implementação será dividida em três fases, de acordo com a prioridade e complexidade das atividades:
+</p>
+
+<ul>
+<li><b>Curto prazo (0-9 meses):</b> Primeira fase focada em estabelecer as bases da governança de dados.</li>
+<li><b>Médio prazo (9-18 meses):</b> Segunda fase voltada para consolidação e expansão das práticas de governança.</li>
+<li><b>Longo prazo (18+ meses):</b> Terceira fase dedicada à maturidade organizacional e adoção de tecnologias avançadas.</li>
+</ul>
+
+<h4>Detalhamento das fases:</h4>
+
+<h5>1. Curto prazo (0-9 meses): Fase inicial</h5>
+<ul>
+<li>
+<p align="justify"><b>Governança e Cultura:</b>
+<ul>
+<li>Formar o Comitê de Governança de Dados e definir papéis e responsabilidades.</li>
+<li>Realizar workshops para engajar stakeholders e criar conscientização sobre governança de dados.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Políticas e Estruturas:</b>
+<ul>
+<li>Desenvolver e publicar a Política de Governança de Dados.</li>
+<li>Criar um inventário preliminar de dados e mapear fontes críticas.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Ferramentas e Processos:</b>
+<ul>
+<li>Selecionar ferramentas para catalogação de dados e monitoramento de qualidade.</li>
+<li>Iniciar a implementação do catálogo de dados.</li>
+</ul>
+</p>
+</li>
+</ul>
+
+<h5>2. Médio prazo (9-18 meses): Fase de consolidação</h5>
+<ul>
+<li>
+<p align="justify"><b>Qualidade e Padrões:</b>
+<ul>
+<li>Estabelecer padrões de nomenclatura e classificação de dados.</li>
+<li>Criar processos de revisão periódica de qualidade e conformidade dos dados.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Segurança e Privacidade:</b>
+<ul>
+<li>Implementar controles de acesso baseados em função.</li>
+<li>Garantir conformidade com regulamentações como a LGPD.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Treinamento e Capacitação:</b>
+<ul>
+<li>Promover treinamentos especializados em ferramentas de governança.</li>
+<li>Expandir o uso do catálogo de dados para toda a organização.</li>
+</ul>
+</p>
+</li>
+</ul>
+
+<h5>3. Longo prazo (18+ meses): Fase de maturidade</h5>
+<ul>
+<li>
+<p align="justify"><b>Análise Avançada:</b>
+<ul>
+<li>Integrar ferramentas de analytics e inteligência artificial para melhorar a gestão de dados.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Monitoramento Automatizado:</b>
+<ul>
+<li>Automatizar o monitoramento de qualidade e conformidade dos dados.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Revisão e Melhoria Contínua:</b>
+<ul>
+<li>Revisar e ajustar políticas e processos com base nas lições aprendidas.</li>
+<li>Ampliar o escopo da governança para novos projetos e áreas de negócio.</li>
+</ul>
+</p>
+</li>
+</ul>
+
+<h3>7.2 Monitoramento e Avaliação</h3>
+<p align="justify">
+O monitoramento contínuo e a avaliação periódica são essenciais para o sucesso do plano. Abaixo estão as estratégias para garantir a conformidade e a eficácia das iniciativas de governança:
+</p>
+
+<ol>
+<li>
+<p align="justify"><b>Indicadores de Desempenho (KPIs):</b>
+<ul>
+<li><b>Qualidade dos dados:</b> Métricas de completude, consistência e precisão.</li>
+<li><b>Adesão ao catálogo de dados:</b> Percentual de dados documentados no catálogo.</li>
+<li><b>Conformidade com padrões:</b> Número de incidentes de não conformidade detectados.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Auditorias Regulares:</b>
+<ul>
+<li>Realizar auditorias trimestrais para avaliar a aderência às políticas e identificar lacunas.</li>
+<li>Compartilhar relatórios com o Comitê de Governança de Dados para análise e ação.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Feedback Contínuo:</b>
+<ul>
+<li>Coletar feedback dos usuários sobre os processos e ferramentas de governança.</li>
+<li>Implementar melhorias com base nos insights dos colaboradores.</li>
+</ul>
+</p>
+</li>
+<li>
+<p align="justify"><b>Revisões Estratégicas:</b>
+<ul>
+<li>Revisar o progresso do roadmap anualmente.</li>
+<li>Ajustar prazos e prioridades com base nos resultados obtidos.</li>
+</ul>
+</p>
+</li>
+</ol>
+
+<h2>8. Conclusão</h2>
+
+<p align="justify">
+A implementação de um Plano de Governança de Dados robusto é um passo essencial para alinhar os dados corporativos aos objetivos estratégicos da Research Promotion. Este plano aborda os desafios de baixa qualidade e estruturação de dados, oferecendo diretrizes claras para otimizar a coleta, armazenamento, uso e compartilhamento das informações.
+</p>
+
+<p align="justify">
+Ao priorizar áreas como Qualidade e Arquitetura de Dados, e ao estabelecer práticas sólidas para gestão de metadados, a organização estará melhor posicionada para construir uma cultura data-driven. Além disso, o roadmap detalhado, aliado aos mecanismos de monitoramento, garantirá que as ações sejam executadas com eficiência e alinhadas às necessidades regulatórias e operacionais.
+</p>
+
+<p align="justify">
+Com a governança de dados, espera-se não apenas mitigar riscos e melhorar a tomada de decisões, mas também criar uma base sólida para inovações futuras, incluindo a integração de analytics avançado e inteligência artificial. Assim, a Research Promotion reforça seu compromisso com a excelência operacional e com a utilização responsável e estratégica dos dados como ativos valiosos.
 </p>
