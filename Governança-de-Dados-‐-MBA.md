@@ -199,7 +199,6 @@ para criar sucesso?
 <p align="justify">
 
 Para o plano de Governança de Dados da Research Promotion, escolhemos as áreas de **Qualidade de Dados** e **Arquitetura de Dados**, conforme definidas pela Roda DAMA. A Qualidade de Dados é essencial para garantir que as informações utilizadas sejam precisas, completas, consistentes, e confiáveis, o que impacta diretamente a capacidade de tomar decisões baseadas em dados sólidos. Já a Arquitetura de Dados é vital para definir como os dados serão organizados, armazenados, integrados e acessados dentro da organização, assegurando que eles estejam estruturados de maneira eficiente e alinhada às necessidades operacionais e estratégicas. Essas áreas são a base para construir um ambiente de dados robusto que permita escalar as operações e fornecer insights de qualidade.
-
 </p>
 
 ### 2.1 Definição do Objetivo
