@@ -565,7 +565,7 @@ O catálogo de dados é uma ferramenta essencial para gerenciar e documentar os 
 <li>
 <p align="justify"><b>Ferramentas de Catalogação:</b>
 <ul>
-<li>Implementar ferramentas para criação e manutenção do catálogo (ex.: Alteryx Connect, Collibra ou Apache Atlas).</li>
+<li>Implementar ferramentas para criação e manutenção do catálogo e será usado o Microsoft Purview.</li>
 <li>Atualizar o catálogo de forma contínua para refletir mudanças no ambiente de dados.</li>
 </ul>
 </p>
