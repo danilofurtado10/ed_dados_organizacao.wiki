@@ -192,6 +192,8 @@ painéis.
 para criar sucesso?
 </p>
 
+---
+
 ## 2. Maturidade de Dados - Research Promotion
 
 ### Definição das áreas
@@ -221,6 +223,7 @@ O principal problema que o Plano de Governança de Dados busca resolver na Resea
     <img src="https://github.com/user-attachments/assets/32de80c8-77f0-44b9-8276-d9bfee6883be" alt="Descrição da imagem">
 </div>
 
+---
 
 ## 4. Criação do Comitê de Governança de Dados - Research Promotion
 ### 4.1 Composição do Comitê
@@ -270,6 +273,8 @@ Além desses membros centrais, cada setor conta com um Data Owner específico, r
 * Data Owner Setor 3
 * Data Owner Setor 4
 * Data Owner Setor 5
+
+---
 
 ## 5. Gestão de Qualidade de Dados e Políticas - Research Promotion
 
@@ -540,6 +545,8 @@ Todas as suspeitas de violação serão investigadas pelo Comitê de Governança
 Após medidas corretivas, o colaborador pode ser submetido a um plano de reabilitação, incluindo treinamento intensivo. O Comitê de Governança de Dados revisará os processos e controles para evitar recorrências.
 </p>
 
+---
+
 <h2>6. Gestão de Metadados</h2>
 <p align="justify">
 A gestão de metadados é fundamental para garantir que os dados da organização sejam compreensíveis, acessíveis e bem organizados. Por meio de um catálogo centralizado e de padrões consistentes, a Research Promotion visa criar um ambiente em que os dados sejam facilmente localizáveis e utilizáveis, apoiando decisões estratégicas e operacionais.
@@ -647,146 +654,107 @@ A definição de padrões claros para nomenclatura e classificação de dados é
 </li>
 </ol>
 
+---
+
 <h2>7. Roadmap de Implementação e Monitoramento</h2>
-<p align="justify">
+
+### Roadmap de Implementação e Monitoramento
+
 O sucesso do plano de governança de dados depende de uma implementação estruturada, com etapas bem definidas e acompanhamento contínuo. Este roadmap estabelece as etapas para a execução e os mecanismos de monitoramento para assegurar a aderência às diretrizes propostas.
-</p>
 
-<h3>7.1 Roadmap de Implementação</h3>
-<p align="justify">
+#### 7.1 Roadmap de Implementação
+
 A implementação será dividida em três fases, de acordo com a prioridade e complexidade das atividades:
-</p>
 
-<ul>
-<li><b>Curto prazo (0-9 meses):</b> Primeira fase focada em estabelecer as bases da governança de dados.</li>
-<li><b>Médio prazo (9-18 meses):</b> Segunda fase voltada para consolidação e expansão das práticas de governança.</li>
-<li><b>Longo prazo (18+ meses):</b> Terceira fase dedicada à maturidade organizacional e adoção de tecnologias avançadas.</li>
-</ul>
+- **Curto prazo (0-9 meses):** Primeira fase focada em estabelecer as bases da governança de dados.  
+- **Médio prazo (9-18 meses):** Segunda fase voltada para consolidação e expansão das práticas de governança.  
+- **Longo prazo (18+ meses):** Terceira fase dedicada à maturidade organizacional e adoção de tecnologias avançadas.  
 
-<h4>Detalhamento das fases:</h4>
+#### Detalhamento das Fases:
 
-<h4>1. Curto prazo (0-9 meses): Fase inicial</h4>
-<ul>
-<li>
-<p align="justify"><b>Governança e Cultura:</b>
-<ul>
-<li>Formar o Comitê de Governança de Dados e definir papéis e responsabilidades.</li>
-<li>Realizar workshops para engajar stakeholders e criar conscientização sobre governança de dados.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Políticas e Estruturas:</b>
-<ul>
-<li>Desenvolver e publicar a Política de Governança de Dados.</li>
-<li>Criar um inventário preliminar de dados e mapear fontes críticas.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Ferramentas e Processos:</b>
-<ul>
-<li>Selecionar ferramentas para catalogação de dados e monitoramento de qualidade.</li>
-<li>Iniciar a implementação do catálogo de dados.</li>
-</ul>
-</p>
-</li>
-</ul>
+#### 1. Curto prazo (0-9 meses): Fase inicial
 
-<h4>2. Médio prazo (9-18 meses): Fase de consolidação</h4>
-<ul>
-<li>
-<p align="justify"><b>Qualidade e Padrões:</b>
-<ul>
-<li>Estabelecer padrões de nomenclatura e classificação de dados.</li>
-<li>Criar processos de revisão periódica de qualidade e conformidade dos dados.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Segurança e Privacidade:</b>
-<ul>
-<li>Implementar controles de acesso baseados em função.</li>
-<li>Garantir conformidade com regulamentações como a LGPD.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Treinamento e Capacitação:</b>
-<ul>
-<li>Promover treinamentos especializados em ferramentas de governança.</li>
-<li>Expandir o uso do catálogo de dados para toda a organização.</li>
-</ul>
-</p>
-</li>
-</ul>
+#### Governança e Cultura:
 
-<h4>3. Longo prazo (18+ meses): Fase de maturidade</h4>
-<ul>
-<li>
-<p align="justify"><b>Análise Avançada:</b>
-<ul>
-<li>Integrar ferramentas de analytics e inteligência artificial para melhorar a gestão de dados.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Monitoramento Automatizado:</b>
-<ul>
-<li>Automatizar o monitoramento de qualidade e conformidade dos dados.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Revisão e Melhoria Contínua:</b>
-<ul>
-<li>Revisar e ajustar políticas e processos com base nas lições aprendidas.</li>
-<li>Ampliar o escopo da governança para novos projetos e áreas de negócio.</li>
-</ul>
-</p>
-</li>
-</ul>
+- Formar o Comitê de Governança de Dados e definir papéis e responsabilidades.  
+- Realizar workshops para engajar stakeholders e criar conscientização sobre governança de dados.  
+- Iniciar capacitação das equipes-chave envolvidas na implementação.  
 
-<h3>7.2 Monitoramento e Avaliação</h3>
-<p align="justify">
+##### Políticas e Estruturas:
+
+- Desenvolver e publicar a Política de Governança de Dados.  
+- Criar um inventário preliminar de dados e mapear fontes críticas.  
+
+##### Ferramentas e Processos:
+
+- Avaliar e selecionar ferramentas para catalogação de dados e monitoramento de qualidade.  
+- Iniciar a implementação do catálogo de dados, começando por fontes críticas.  
+
+#### 2. Médio prazo (9-18 meses): Fase de consolidação
+
+#### Qualidade e Padrões:
+
+- Estabelecer padrões de nomenclatura e classificação de dados.  
+- Criar processos incrementais de revisão periódica de qualidade e conformidade dos dados.  
+
+#### Segurança e Privacidade:
+
+- Implementar controles de acesso baseados em função.  
+- Garantir conformidade com regulamentações como a LGPD.  
+
+#### Treinamento e Capacitação:
+
+- Expandir o treinamento especializado para todas as equipes relevantes.  
+- Promover o uso do catálogo de dados em toda a organização.  
+
+#### Pilotos Tecnológicos:
+
+- Conduzir pilotos com ferramentas de analytics para validar sua aplicação em gestão de dados.  
+
+#### 3. Longo prazo (18+ meses): Fase de maturidade
+
+#### Análise Avançada:
+
+- Expandir o uso de ferramentas de analytics e inteligência artificial, alinhadas aos objetivos de negócio.  
+- Incorporar insights obtidos nos pilotos para aumentar a eficácia.  
+
+#### Monitoramento Automatizado:
+
+- Expandir a automação do monitoramento de qualidade e conformidade dos dados, baseada em lições aprendidas.  
+
+#### Revisão e Melhoria Contínua:
+
+- Revisar e ajustar políticas e processos com base nas lições aprendidas.  
+- Ampliar o escopo da governança para novos projetos e áreas de negócio.  
+
+
+### 7.2 Monitoramento e Avaliação
+
 O monitoramento contínuo e a avaliação periódica são essenciais para o sucesso do plano. Abaixo estão as estratégias para garantir a conformidade e a eficácia das iniciativas de governança:
-</p>
 
-<ol>
-<li>
-<p align="justify"><b>Indicadores de Desempenho (KPIs):</b>
-<ul>
-<li><b>Qualidade dos dados:</b> Métricas de completude, consistência e precisão.</li>
-<li><b>Adesão ao catálogo de dados:</b> Percentual de dados documentados no catálogo.</li>
-<li><b>Conformidade com padrões:</b> Número de incidentes de não conformidade detectados.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Auditorias Regulares:</b>
-<ul>
-<li>Realizar auditorias trimestrais para avaliar a aderência às políticas e identificar lacunas.</li>
-<li>Compartilhar relatórios com o Comitê de Governança de Dados para análise e ação.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Feedback Contínuo:</b>
-<ul>
-<li>Coletar feedback dos usuários sobre os processos e ferramentas de governança.</li>
-<li>Implementar melhorias com base nos insights dos colaboradores.</li>
-</ul>
-</p>
-</li>
-<li>
-<p align="justify"><b>Revisões Estratégicas:</b>
-<ul>
-<li>Revisar o progresso do roadmap anualmente.</li>
-<li>Ajustar prazos e prioridades com base nos resultados obtidos.</li>
-</ul>
-</p>
-</li>
-</ol>
+#### Indicadores de Desempenho (KPIs):
+
+- **Qualidade dos dados:** Métricas de completude, consistência e precisão.  
+- **Adesão ao catálogo de dados:** Percentual de dados documentados no catálogo.  
+- **Conformidade com padrões:** Número de incidentes de não conformidade detectados.  
+- **Engajamento dos stakeholders:** Taxa de participação em workshops e treinamentos.  
+
+#### Auditorias Regulares:
+
+- Realizar auditorias trimestrais para avaliar a aderência às políticas e identificar lacunas.  
+- Compartilhar relatórios com o Comitê de Governança de Dados para análise e ação.  
+
+#### Feedback Contínuo:
+
+- Coletar feedback dos usuários sobre os processos e ferramentas de governança.  
+- Implementar melhorias com base nos insights dos colaboradores.  
+
+#### Revisões Estratégicas:
+
+- Revisar o progresso do roadmap anualmente.  
+- Ajustar prazos e prioridades com base nos resultados obtidos.  
+
+---
 
 <h2>8. Conclusão</h2>
 
