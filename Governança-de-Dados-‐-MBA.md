@@ -662,6 +662,12 @@ A definição de padrões claros para nomenclatura e classificação de dados é
 
 O sucesso do plano de governança de dados depende de uma implementação estruturada, com etapas bem definidas e acompanhamento contínuo. Este roadmap estabelece as etapas para a execução e os mecanismos de monitoramento para assegurar a aderência às diretrizes propostas.
 
+<p align="justify"> 
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/4e13156d-164c-4a60-aa34-00129c3eda3c" alt="Descrição da imagem">
+</div>
+
 #### 7.1 Roadmap de Implementação
 
 A implementação será dividida em três fases, de acordo com a prioridade e complexidade das atividades:
