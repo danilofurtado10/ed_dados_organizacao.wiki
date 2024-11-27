@@ -481,12 +481,15 @@ A Política de Governança de Dados será revisada anualmente pelo Comitê de Go
 
 </p>
 
-<h3>5.2.11 Consequências por Quebra da Política de Governança de Dados</h3>
+#### 5.2.11 Consequências por Quebra da Política de Governança de Dados
+
+
 <p align="justify">
 A Research Promotion adota uma abordagem de tolerância zero para violações intencionais da Política de Governança de Dados. Qualquer desvio das diretrizes estabelecidas será tratado com seriedade, levando em consideração a gravidade da infração e o impacto nos dados corporativos. As medidas aplicáveis incluem:
 </p>
 
-<h4>1. Categorias de Violações</h4>
+#### 1. Categorias de Violações
+
 <p align="justify">
 As infrações à política de governança de dados serão classificadas como:
 </p>
@@ -498,7 +501,8 @@ As infrações à política de governança de dados serão classificadas como:
 
 <h4>2. Medidas Corretivas e Sanções</h4>
 <p align="justify">
-<b>a) Para violações leves:</b>
+
+##### a) Para violações leves:
 </p>
 <ul>
 <li>Orientação formal sobre a política e a necessidade de conformidade.</li>
@@ -506,7 +510,8 @@ As infrações à política de governança de dados serão classificadas como:
 </ul>
 
 <p align="justify">
-<b>b) Para violações moderadas:</b>
+
+##### b) Para violações moderadas:
 </p>
 <ul>
 <li>Advertência escrita registrada no histórico do colaborador.</li>
@@ -515,19 +520,23 @@ As infrações à política de governança de dados serão classificadas como:
 </ul>
 
 <p align="justify">
-<b>c) Para violações graves:</b>
+
+##### c) Para violações graves:
+
 </p>
 <ul>
 <li>Suspensão ou rescisão do contrato de trabalho, conforme legislação aplicável.</li>
 <li>Comunicação às autoridades competentes em casos que envolvam descumprimento legal, como infrações à LGPD.</li>
 </ul>
 
-<h4>3. Investigação de Violações</h4>
+#### 3. Investigação de Violações
+
 <p align="justify">
 Todas as suspeitas de violação serão investigadas pelo Comitê de Governança de Dados. A investigação incluirá a coleta de evidências, entrevistas com envolvidos e análise do impacto causado.
 </p>
 
-<h4>4. Reabilitação e Prevenção</h4>
+#### 4. Reabilitação e Prevenção
+
 <p align="justify">
 Após medidas corretivas, o colaborador pode ser submetido a um plano de reabilitação, incluindo treinamento intensivo. O Comitê de Governança de Dados revisará os processos e controles para evitar recorrências.
 </p>
@@ -657,7 +666,7 @@ A implementação será dividida em três fases, de acordo com a prioridade e co
 
 <h4>Detalhamento das fases:</h4>
 
-<h5>1. Curto prazo (0-9 meses): Fase inicial</h5>
+<h4>1. Curto prazo (0-9 meses): Fase inicial</h4>
 <ul>
 <li>
 <p align="justify"><b>Governança e Cultura:</b>
@@ -685,7 +694,7 @@ A implementação será dividida em três fases, de acordo com a prioridade e co
 </li>
 </ul>
 
-<h5>2. Médio prazo (9-18 meses): Fase de consolidação</h5>
+<h4>2. Médio prazo (9-18 meses): Fase de consolidação</h4>
 <ul>
 <li>
 <p align="justify"><b>Qualidade e Padrões:</b>
@@ -713,7 +722,7 @@ A implementação será dividida em três fases, de acordo com a prioridade e co
 </li>
 </ul>
 
-<h5>3. Longo prazo (18+ meses): Fase de maturidade</h5>
+<h4>3. Longo prazo (18+ meses): Fase de maturidade</h4>
 <ul>
 <li>
 <p align="justify"><b>Análise Avançada:</b>
